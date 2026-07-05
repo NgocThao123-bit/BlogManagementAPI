@@ -7,6 +7,12 @@
 ##
 ## Get latest from https://github.com/github/gitignore/blob/main/Dotnet.gitignore
 
+# Visual Studio IDE
+.vs/
+.vscode/
+*.sln.iml
+*.user
+*.suo
 # Build results
 [Dd]ebug/
 [Dd]ebugPublic/
