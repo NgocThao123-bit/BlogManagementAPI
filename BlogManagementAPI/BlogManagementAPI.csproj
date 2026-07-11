@@ -29,11 +29,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Application\" />
     <Folder Include="Controllers\" />
-    <Folder Include="Domain\DTOs\" />
-    <Folder Include="Domain\Exceptions\" />
-    <Folder Include="Domain\Settings\" />
     <Folder Include="Presentation\" />
   </ItemGroup>
 
